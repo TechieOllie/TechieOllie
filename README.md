@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">My name is Ollie and I'm a Student, from ESEO Angers - France.</p>
+<p align="left">My name is Ol and I'm a Student in my third year at ESEO Angers - France doing a BAC+3.</p>
 
 ###
 
@@ -44,7 +44,6 @@
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=TechieOllie&locale=en&mode=weekly&theme=gotham&hide_border=true&border_radius=5&date_format=j%20M%5B%20Y%5D&order=3" height="150" alt="streak graph" /> <br>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TechieOllie&radius=16&theme=gotham&area=true&order=5&hide_title=false&hide_border=true" height="200" alt="activity-graph graph"  />
 </div>
 
 ###
